@@ -11,6 +11,10 @@
 - ### ✔ export profile
   - [x] static mesh
   - [x] character
+- ### ✔ custom collision
+  - [x] optimize make custom collision
+  - [x] move custom collision into collections
+  - [x] make custom collision semi transparent green for better visibility
 
 ## v1.0.1
 - nope
