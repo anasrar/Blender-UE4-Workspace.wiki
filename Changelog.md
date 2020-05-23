@@ -15,6 +15,7 @@
   - [x] optimize make custom collision
   - [x] move custom collision into collections
   - [x] make custom collision semi transparent green for better visibility
+  - [x] custom collision picker from mesh
 
 ## v1.0.1
 - nope
