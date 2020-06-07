@@ -16,6 +16,9 @@
   - [x] move custom collision into collections
   - [x] make custom collision semi transparent green for better visibility
   - [x] custom collision picker from mesh
+- ### ✔ character
+  - [x] generate rig
+  - [x] add twist bone
 
 ## v1.0.1
 - nope
