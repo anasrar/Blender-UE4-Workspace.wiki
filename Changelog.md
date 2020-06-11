@@ -11,6 +11,7 @@
 - ### ✔ export profile
   - [x] static mesh
   - [x] character
+  - [x] animation
 - ### ✔ custom collision
   - [x] optimize make custom collision
   - [x] move custom collision into collections
@@ -19,6 +20,8 @@
 - ### ✔ character
   - [x] generate rig
   - [x] add twist bone
+- ### ✔ animation
+  - [x] export animation
 
 ## v1.0.1
 - nope
