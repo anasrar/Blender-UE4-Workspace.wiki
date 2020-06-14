@@ -23,5 +23,8 @@
 - ### ✔ animation
   - [x] export animation
 
+- ### Bug Fix
+  - [x] wrong bone orient in blender 2.83
+
 ## v1.0.1
 - nope
