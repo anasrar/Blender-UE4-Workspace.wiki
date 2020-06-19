@@ -2,9 +2,13 @@
 
 ## Table of content
 - [upcoming version](#upcoming-version)
+- [v1.2.1](#v121)
 - [v1.0.1](#v101)
 
 ## upcoming version
+- ### nope
+
+## v1.2.1
 - ### ✔ reset variable after open blend file
   - [x] disconnect from unreal
   - [x] character skeleton list
