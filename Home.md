@@ -3,6 +3,7 @@ Welcome to the Blender-UE4-Workspace wiki!
 # Table of content
 - [Changelog](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Changelog#changelog)
   * [upcoming version](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Changelog#upcoming-version)
+  * [v1.2.1](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Changelog#v121)
   * [v1.0.1](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Changelog#v101)
 - [Export Type](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Export-option#export-type)
   * [To FBX](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Export-option#to-fbx)
