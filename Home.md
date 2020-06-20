@@ -18,5 +18,6 @@ Welcome to the Blender-UE4-Workspace wiki!
     - [Create From Mesh](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Static-Mesh#create-from-mesh)
   * [Limitation](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Static-Mesh#limitation)
 - [Character](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Character#character)
+  * [Root Bone](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Character#root-bone)
   * [Modular Character](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Character#modular-character)
   * [Limitation](https://github.com/anasrar/Blender-UE4-Workspace/wiki/Character#limitation)
