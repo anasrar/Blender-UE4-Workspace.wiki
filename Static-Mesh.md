@@ -24,3 +24,4 @@ Add New Mesh > Select Mesh > UE4Workspace > Object Panel > Custom Collision > Co
 ## Limitation
 
 - Do not rename the mesh, because it will not rename the custom collision name
+- Do not **Hide** or **Disable in Viewports** Custom Collision **Collection**
