@@ -6,7 +6,17 @@
 - [v1.0.1](#v101)
 
 ## upcoming version
-- ### nope
+- ### new feature
+  - [x] socket
+  - [x] humanoid face rig
+  - [x] retarget animation (experimental)
+- ### improve
+  - [x] control rig
+  - [x] custom collision
+- ### changes
+  - [x] all object panel now using sub panel
+  - [x] panel closed by default
+  - [x] pole calculation location
 
 ## v1.2.1
 - ### ✔ reset variable after open blend file
