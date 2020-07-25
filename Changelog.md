@@ -13,6 +13,7 @@
 - ### improve
   - [x] control rig
   - [x] custom collision
+  - [x] custom bone
 - ### changes
   - [x] all object panel now using sub panel
   - [x] panel closed by default
