@@ -2,10 +2,14 @@
 
 ## Table of content
 - [upcoming version](#upcoming-version)
+- [v1.3.0](#v130)
 - [v1.2.1](#v121)
 - [v1.0.1](#v101)
 
 ## upcoming version
+- ### NOPE
+
+## v1.3.0
 - ### new feature
   - [x] socket
   - [x] humanoid face rig
